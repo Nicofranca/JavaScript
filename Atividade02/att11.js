@@ -13,3 +13,9 @@ console.log(carro.marca);
 
 carro.ano = 2025;
 console.log(carro.ano);
+
+carro.getDescricao = function(){
+    return `Marca: ${this.marca} - Modelo ${this.modelo} - Ano: ${this.ano}`
+}
+
+console.log(carro.getDescricao())
